@@ -1,0 +1,36 @@
+// Legacy button classes — kept for backward compatibility
+// New design uses btn-primary / btn-ghost from style.scss
+.button {
+    border: none;
+    outline: none;
+    padding: 0.65rem 1.4rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    background: rgba(255,255,255,0.06);
+    color: #D1D5DB;
+    border: 1px solid rgba(255,255,255,0.08);
+
+    &.primary-button {
+        background: linear-gradient(135deg, #7C3AED, #2563EB);
+        color: white;
+        border: none;
+        box-shadow: 0 0 20px rgba(124,58,237,0.2);
+
+        &:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 24px rgba(124,58,237,0.35);
+        }
+    }
+
+    &:hover {
+        background: rgba(255,255,255,0.1);
+    }
+
+    &:active {
+        transform: scale(0.97);
+    }
+}
